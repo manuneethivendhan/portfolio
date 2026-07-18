@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuneethivendhan T | Embedded Systems & Electronics Engineer</title>
+    <meta name="description" content="Portfolio of Manuneethivendhan T - Electronics & Communication Engineering Student specializing in Embedded Systems and IoT.">
+    <meta name="keywords" content="Manuneethivendhan T, Embedded Engineer, IoT Developer, STM32, ESP32, Kumaraguru College of Technology, ECE Student Portfolio">
+    <meta name="author" content="Manuneethivendhan T">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Manuneethivendhan T<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#institution" class="nav-link">Institution</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <!-- Sun Icon (SVG) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    <!-- Moon Icon (SVG) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+                
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open Navigation Menu">
+                    <!-- Menu Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    <!-- Close X Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Glowing background shapes -->
+        <div class="bg-glow bg-glow-1"></div>
+        <div class="bg-glow bg-glow-2"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-container reveal-fade">
+                    <span class="hero-badge">Welcome to my portfolio</span>
+                </div>
+                <h1 class="hero-title reveal-fade">
+                    Hi, I'm <span class="text-gradient">Manuneethivendhan T</span>
+                </h1>
+                <h2 class="hero-subtitle reveal-fade">
+                    I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-tagline reveal-fade">
+                    Designing embedded solutions with robust firmware and smart IoT integrations.
+                </p>
+                <p class="hero-intro reveal-fade">
+                    I build real-time embedded systems and automation projects using STM32, ESP32, C/C++, and Python. Passionate about solving complex physical problems and creating secure, scalable hardware integrations.
+                </p>
+                <div class="hero-buttons reveal-fade">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </a>
+                    <a href="#" class="btn btn-outline" id="download-resume-btn">
+                        <span>Download Resume</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll to About Section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="about-section section">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">A Bit About Who I Am</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text reveal-fade">
+                        <p>
+                            I'm <strong>Manuneethivendhan T</strong>. I am a final-year <strong>Electronics and Communication Engineering</strong> student at <strong>Kumaraguru College of Technology</strong>.
+                        </p>
+                        <p>
+                            I have a strong interest in Embedded Systems, IoT, and Electronics. I enjoy building real-time embedded projects using STM32, ESP32, C/C++, and Python. I am seeking an opportunity to contribute my technical skills and grow as an Embedded Engineer.
+                        </p>
+                        
+                        <div class="interests-container">
+                            <h3 class="interests-title">Primary Areas of Interest</h3>
+                            <div class="interests-tags">
+                                <span class="interest-tag">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/></svg>
+                                    Embedded Systems
+                                </span>
+                                <span class="interest-tag">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><circle cx="12" cy="20" r="2"/></svg>
+                                    Internet of Things (IoT)
+                                </span>
+                                <span class="interest-tag">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L18 6M6 6l12 12"/></svg>
+                                    Automation & PLC
+                                </span>
+                                <span class="interest-tag">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="10" x2="6" y2="14"/><line x1="18" y1="10" x2="18" y2="14"/></svg>
+                                    PCB & System Design
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-highlights reveal-fade">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                            </div>
+                            <h3>ECE Final Year</h3>
+                            <p>Kumaraguru College of Technology</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/></svg>
+                            </div>
+                            <h3>Embedded Engineer</h3>
+                            <p>Focus on STM32, ESP32, & Firmware</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <h3>Double Intern</h3>
+                            <p>Wizard Systems & NLC India Ltd</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                            </div>
+                            <h3>Academic Grade</h3>
+                            <p>Strong ECE CGPA of 8.2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section section-alt">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Work History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="single-timeline-container reveal-fade">
+                    <div class="timeline-items">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Internship – Wizard Systems</span>
+                                <h4 class="timeline-item-title">Embedded Electronics & Hardware Intern</h4>
+                                <h5 class="timeline-item-subtitle">Wizard Systems</h5>
+                                <p class="timeline-item-desc">
+                                    Focused on embedded systems verification, board assembly, and circuit evaluation:
+                                </p>
+                                <ul class="timeline-list">
+                                    <li>SMPS Testing & Analysis</li>
+                                    <li>JFET Characterization & Testing</li>
+                                    <li>PCB Component Assembly & Soldering</li>
+                                    <li>Debugging Embedded Electronics circuitry</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Internship – NLC India Ltd</span>
+                                <h4 class="timeline-item-title">Industrial Automation Intern</h4>
+                                <h5 class="timeline-item-subtitle">NLC India Ltd (Neyveli Lignite Corporation)</h5>
+                                <p class="timeline-item-desc">
+                                    Gained exposure to enterprise industrial systems and programmable automation controllers:
+                                </p>
+                                <ul class="timeline-list">
+                                    <li>PLC Programming utilizing Siemens S7-300</li>
+                                    <li>Industrial Automation logic flow configuration</li>
+                                    <li>Wireless Communication integration in automation networks</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Academic Background</span>
+                    <h2 class="section-title">Education Journey</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="single-timeline-container reveal-fade">
+                    <div class="timeline-items">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023 – 2027</span>
+                                <h4 class="timeline-item-title">B.E. Electronics and Communication Engineering</h4>
+                                <h5 class="timeline-item-subtitle">Kumaraguru College of Technology</h5>
+                                <div class="timeline-grade">
+                                    <span class="grade-label">CGPA:</span>
+                                    <span class="grade-val">8.2</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Completed 2023</span>
+                                <h4 class="timeline-item-title">Higher Secondary Education</h4>
+                                <h5 class="timeline-item-subtitle">Jawahar Matric Higher Secondary School</h5>
+                                <div class="timeline-grade">
+                                    <span class="grade-label">Percentage:</span>
+                                    <span class="grade-val">90.33%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section section-alt">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Capabilities</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="skills-container-grid reveal-fade">
+                    <!-- Programming -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <!-- Code-2 Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="skill-cat-icon icon-programming" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skill-tags-list">
+                            <span class="skill-tag-item tag-programming">C</span>
+                            <span class="skill-tag-item tag-programming">C++</span>
+                            <span class="skill-tag-item tag-programming">Python</span>
+                        </div>
+                    </div>
+
+                    <!-- Embedded -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <!-- CPU Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="skill-cat-icon icon-webdev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2" ry="2"/><rect width="6" height="6" x="9" y="9"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M20 9h3"/><path d="M20 15h3"/><path d="M1 9h3"/><path d="M1 15h3"/></svg>
+                            <h3>Embedded Platforms</h3>
+                        </div>
+                        <div class="skill-tags-list">
+                            <span class="skill-tag-item tag-webdev">STM32</span>
+                            <span class="skill-tag-item tag-webdev">ESP32</span>
+                            <span class="skill-tag-item tag-webdev">Arduino</span>
+                        </div>
+                    </div>
+
+                    <!-- Software -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <!-- Terminal / Software Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="skill-cat-icon icon-hardware" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                            <h3>Design Software</h3>
+                        </div>
+                        <div class="skill-tags-list">
+                            <span class="skill-tag-item tag-hardware">Keil uVision</span>
+                            <span class="skill-tag-item tag-hardware">Proteus Simulation</span>
+                            <span class="skill-tag-item tag-hardware">MATLAB</span>
+                            <span class="skill-tag-item tag-hardware">HFSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Protocols -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <!-- Network / Protocols Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="skill-cat-icon icon-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="2" y="2" rx="2"/><rect width="8" height="8" x="14" y="14" rx="2"/><path d="M6 10v4c0 1.1.9 2 2 2h4"/><path d="M20 10V6c0-1.1-.9-2-2-2h-4"/></svg>
+                            <h3>Hardware Protocols</h3>
+                        </div>
+                        <div class="skill-tags-list">
+                            <span class="skill-tag-item tag-soft">UART</span>
+                            <span class="skill-tag-item tag-soft">SPI</span>
+                            <span class="skill-tag-item tag-soft">I2C</span>
+                            <span class="skill-tag-item tag-soft">MQTT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Engineering Showcase</span>
+                    <h2 class="section-title">Hardware & Embedded Projects</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal-fade">
+                        <div class="project-header">
+                            <span class="project-badge">STM32 + Sensors</span>
+                            <div class="project-icons">
+                                <a href="https://github.com/manuneethivendhant" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Automatic Vegetable Transplanter</h3>
+                            <p class="project-description">
+                                Developed an STM32-based automated mechanism designed to automate agricultural vegetable transplantation.
+                            </p>
+                            <h4 class="project-subtitle">Key Details:</h4>
+                            <ul class="project-features-list">
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    STM32-based Automation Controller
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    High-precision Stepper Motor Control
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    Multiple Sensor Integration & Feedback Calibration
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags">
+                                <span>STM32 Firmware</span>
+                                <span>Stepper Logic</span>
+                                <span>Sensor Fusion</span>
+                                <span>Agriculture Tech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal-fade">
+                        <div class="project-header">
+                            <span class="project-badge">ESP32 + GPS</span>
+                            <div class="project-icons">
+                                <a href="https://github.com/manuneethivendhant" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">ESP32 GPS Tracking System</h3>
+                            <p class="project-description">
+                                Designed a compact hardware tracker for real-time location mapping, data communication, and telemetry sync.
+                            </p>
+                            <h4 class="project-subtitle">Key Details:</h4>
+                            <ul class="project-features-list">
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    Real-time Location GPS Monitoring
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    ESP32 Core Microcontroller
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    Neo-6M GPS Module interfacing
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags">
+                                <span>ESP32</span>
+                                <span>Neo-6M GPS</span>
+                                <span>Telemetry</span>
+                                <span>IoT Protocols</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal-fade">
+                        <div class="project-header">
+                            <span class="project-badge">STM32 + Voice Control</span>
+                            <div class="project-icons">
+                                <a href="https://github.com/manuneethivendhant" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Industrial Safety System</h3>
+                            <p class="project-description">
+                                Voice-controlled emergency shutdown interface intended to protect equipment and operators from active industrial hazards.
+                            </p>
+                            <h4 class="project-subtitle">Key Details:</h4>
+                            <ul class="project-features-list">
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    Voice-controlled Emergency Interruption
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    STM32 Microcontroller Core
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                                    Fast-response relay circuit triggering
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags">
+                                <span>STM32</span>
+                                <span>Voice Module</span>
+                                <span>Relay Controls</span>
+                                <span>Industrial Safety</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Institution Section -->
+        <section id="institution" class="institution-section section section-alt">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Campus Profile</span>
+                    <h2 class="section-title">Kumaraguru College of Technology</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="inst-wrapper reveal-fade">
+                    <div class="inst-card">
+                        <div class="inst-info-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                            <h3>Department of Electronics & Communication Engineering</h3>
+                        </div>
+                        <p class="inst-desc">
+                            Focused on Embedded Systems, IoT, VLSI, Communication Systems, and Electronics. Actively participating in internships, workshops, and technical projects to combine engineering theory with practical product development.
+                        </p>
+                        <div class="inst-highlights">
+                            <div class="inst-pill">STM32 & ARM Architectures</div>
+                            <div class="inst-pill">Verilog & VLSI</div>
+                            <div class="inst-pill">Radio Design & Antenna Labs</div>
+                            <div class="inst-pill">Active Prototyping</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Credentials</span>
+                    <h2 class="section-title">Certifications & Activities</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="cert-grid-manuneethi reveal-fade">
+                    <!-- Certifications Column -->
+                    <div class="cert-column">
+                        <h3 class="column-title-manuneethi">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                            Professional Certifications
+                        </h3>
+                        <div class="certifications-list">
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>NPTEL – Introduction to IoT</h4>
+                                    <p class="cert-org">IIT Madras Platform</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>IBM – NASSCOM Digital Skills</h4>
+                                    <p class="cert-org">IoT & Embedded Specialization</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Technical Workshops & Sports -->
+                    <div class="cert-column">
+                        <h3 class="column-title-manuneethi">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg>
+                            Workshops & Activities
+                        </h3>
+                        <div class="certifications-list">
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>SystemVerilog Workshop</h4>
+                                    <p class="cert-org">RTL Verification Seminar</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>Antenna Design Workshop</h4>
+                                    <p class="cert-org">HFSS CAD Simulator Training</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>Division-level Carrom Player</h4>
+                                    <p class="cert-org">Co-curricular Achievement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section section-alt">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info Cards -->
+                    <div class="contact-info reveal-fade">
+                        <h3 class="contact-subtitle">Get in Touch</h3>
+                        <p class="contact-desc">
+                            Have an interesting project, internship opportunity, or just want to chat about embedded hardware, microcontrollers, or RF simulation? Feel free to reach out!
+                        </p>
+                        
+                        <div class="info-details">
+                            <a href="mailto:manuneethivendhan.t.2023@gmail.com" class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>Email</span>
+                                    <strong>manuneethivendhan.t.2023@gmail.com</strong>
+                                </div>
+                            </a>
+                            <a href="https://linkedin.com/in/manuneethivendhant" target="_blank" rel="noopener noreferrer" class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>LinkedIn</span>
+                                    <strong>linkedin.com/in/manuneethivendhant</strong>
+                                </div>
+                            </a>
+                            <a href="https://github.com/manuneethivendhant" target="_blank" rel="noopener noreferrer" class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>GitHub</span>
+                                    <strong>github.com/manuneethivendhant</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container reveal-fade">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Collaboration / Internship Opportunity">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Hi Manuneethivendhan, I'd love to connect with you regarding..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Manuneethivendhan T. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/manuneethivendhant" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+                <a href="https://linkedin.com/in/manuneethivendhant" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="mailto:manuneethivendhan.t.2023@gmail.com" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+            </div>
+            <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to top">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
